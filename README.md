@@ -243,13 +243,25 @@ Python Desktop Application.
 
 ---
 
-## 🐍 Contribution Animation
+
+## 🌐 Network Animation
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:082f49,100:00BFFF&height=3"/>
+
+<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="450" alt="Animated digital network"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=600&lines=Connecting+Networks...;Routing+Data+Packets...;Building+Network+Topologies...;Creating+Digital+Connections...;Future+Network+Engineer+%F0%9F%9A%80" alt="Networking animation"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-NETWORK%20CONNECTED-00BFFF?style=for-the-badge&logo=cisco&logoColor=white"/>
 
 </div>
+
 
 ---
 
