@@ -1,19 +1,23 @@
 
-<!-- ═══════════════ NETWORKING HEADER ═══════════════ -->
+
+## 🌐 Network Data Flow
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:082f49,100:00BFFF&height=220&section=header&text=UDITHA%20KUSHAN&fontSize=45&fontColor=00F7FF&fontAlignY=35&desc=NETWORKING%20%7C%20IT%20%7C%20DEVELOPMENT&descSize=16&descAlignY=55&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:003B5C,100:00F7FF&height=4"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=700&color=00F7FF&center=true&vCenter=true&width=700&lines=Aspiring+Network+Engineer;Computer+Networking+Enthusiast+%F0%9F%8C%90;Learning+Cisco+Technologies;Exploring+Network+Security;Learn+%E2%80%A2+Build+%E2%80%A2+Connect" alt="Typing animation"/>
+<img src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif" width="500" alt="Digital network animation"/>
 
-<br>
+<br/>
 
-<img src="https://img.shields.io/badge/Focus-Computer%20Networking-00BFFF?style=for-the-badge&logo=cisco&logoColor=white"/>
-<img src="https://img.shields.io/badge/Career-Aspiring%20Network%20Engineer-003366?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Location-Sri%20Lanka-0078D4?style=for-the-badge"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2000&pause=500&color=00F7FF&center=true&vCenter=true&width=600&lines=Initializing+Network...;Establishing+Connections...;Transferring+Data+Packets...;Network+Communication+Active...;Connecting+The+Digital+World+%F0%9F%8C%90"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/NETWORK-ONLINE-00F7FF?style=for-the-badge&logo=cisco&logoColor=white"/>
 
 </div>
+
 
 ---
 
